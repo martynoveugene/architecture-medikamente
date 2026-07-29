@@ -1,0 +1,101 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Ji_c6_-wfitS86WcCH-P">
+    <mxGraphModel dx="994" dy="697" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-18" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_NRFrPj6Q7UbNT_lARpG-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-19" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Паспорт/&lt;br&gt;полис/&lt;br&gt;контакты" vertex="1">
+          <mxGeometry relative="1" x="-0.2182" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-27" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_NRFrPj6Q7UbNT_lARpG-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-28" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Оплата&lt;br&gt;(наличные/карта)" vertex="1">
+          <mxGeometry relative="1" x="-0.3614" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Пациент" vertex="1">
+          <mxGeometry height="50" width="100" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-20" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="_NRFrPj6Q7UbNT_lARpG-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-21" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ФИО/&lt;br&gt;дата и время" vertex="1">
+          <mxGeometry relative="1" x="-0.25" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-3" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Записать на прием/&lt;br&gt;Администратор" vertex="1">
+          <mxGeometry height="115" width="115" x="302" y="87.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-5" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" value="Журнал приема&lt;br&gt;файлы Excel" vertex="1">
+          <mxGeometry height="105" width="130" x="594" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-29" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_NRFrPj6Q7UbNT_lARpG-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-30" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Сумма/&lt;br&gt;дата/&lt;br&gt;фискальный номер" vertex="1">
+          <mxGeometry relative="1" x="-0.1495" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-6" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Провести платеж/&lt;br&gt;Администратор" vertex="1">
+          <mxGeometry height="110" width="110" x="307" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-16" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_NRFrPj6Q7UbNT_lARpG-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-17" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Жалобы/&lt;br&gt;диагноз/&lt;br&gt;назначения" vertex="1">
+          <mxGeometry relative="1" x="-0.1636" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-7" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач" vertex="1">
+          <mxGeometry height="50" width="100" x="80" y="409.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-25" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_NRFrPj6Q7UbNT_lARpG-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-26" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Обновленная мед карта&lt;br&gt;скан анализа" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-8" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Внести данные в мед карту" vertex="1">
+          <mxGeometry height="115.5" width="115.5" x="307" y="376.75" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-10" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" value="Журнал платежей&lt;br&gt;файлы Excel / сканы" vertex="1">
+          <mxGeometry height="105" width="130" x="592" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-11" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" value="Медицинские карты&lt;br&gt;и реестр анализов&lt;br&gt;файлы Excel / сканы" vertex="1">
+          <mxGeometry height="105" width="130" x="590" y="382" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-23" edge="1" parent="1" source="_NRFrPj6Q7UbNT_lARpG-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="_NRFrPj6Q7UbNT_lARpG-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-24" connectable="0" parent="_NRFrPj6Q7UbNT_lARpG-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Результат&lt;br&gt;анализа" vertex="1">
+          <mxGeometry relative="1" x="-0.5869" y="2" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-22" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Лаборатория" vertex="1">
+          <mxGeometry height="50" width="100" x="80" y="504" as="geometry" />
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-31" parent="1" style="swimlane;startSize=0;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="" vertex="1">
+          <mxGeometry height="505" width="180" x="570" y="45" as="geometry">
+            <mxRectangle height="40" width="50" x="570" y="45" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_NRFrPj6Q7UbNT_lARpG-33" parent="_NRFrPj6Q7UbNT_lARpG-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Общий диск" vertex="1">
+          <mxGeometry height="30" width="70" x="84" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
