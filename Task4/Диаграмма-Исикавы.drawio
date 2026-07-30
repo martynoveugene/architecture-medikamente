@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="WP-i1dCddQANFk30z1vf">
+    <mxGraphModel dx="994" dy="697" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RR5euRdX76oXRWHgwMfk-1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="RR5euRdX76oXRWHgwMfk-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="360" as="sourcePoint" />
+            <mxPoint x="720" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.cone2;dx=0.5;dy=0.9;direction=south;" value="" vertex="1">
+          <mxGeometry height="160" width="140" x="670" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Проблемы при миграции в новые микросервисы" vertex="1">
+          <mxGeometry height="50" width="110" x="670" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-4" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.cone2;dx=0.5;dy=0.9;direction=south;" value="" vertex="1">
+          <mxGeometry height="70" width="70" x="50" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="120" as="sourcePoint" />
+            <mxPoint x="320" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Люди" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="120" as="sourcePoint" />
+            <mxPoint x="600" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Технологии" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="600" as="sourcePoint" />
+            <mxPoint x="320" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Окружение" vertex="1">
+          <mxGeometry height="30" width="60" x="140" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="600" as="sourcePoint" />
+            <mxPoint x="600" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Процессы" vertex="1">
+          <mxGeometry height="30" width="60" x="440" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нехватка компетенций" vertex="1">
+          <mxGeometry height="30" width="140" x="10" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Неудачная декомпозиция" vertex="1">
+          <mxGeometry height="30" width="160" x="290" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сопротивление изменениям" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Невыстроенный CI/CD" vertex="1">
+          <mxGeometry height="30" width="130" x="300" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Невозможность масштабировать" vertex="1">
+          <mxGeometry height="30" width="190" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Проблемы с отказоустойчивостью" vertex="1">
+          <mxGeometry height="30" width="200" x="20" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сложность настройки RBAC" vertex="1">
+          <mxGeometry height="30" width="170" x="330" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сложность с объединением филиалов" vertex="1">
+          <mxGeometry height="30" width="160" x="90" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отсутствие аудита" vertex="1">
+          <mxGeometry height="30" width="130" x="340" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет шифрования" vertex="1">
+          <mxGeometry height="30" width="110" x="410" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сложность классификации данных" vertex="1">
+          <mxGeometry height="30" width="160" x="370" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Дефицит специализированных кадров" vertex="1">
+          <mxGeometry height="30" width="170" x="20" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="16" y="200" as="sourcePoint" />
+            <mxPoint x="186" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="296" y="200" as="sourcePoint" />
+            <mxPoint x="466" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="66" y="260" as="sourcePoint" />
+            <mxPoint x="236" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="347" y="260" as="sourcePoint" />
+            <mxPoint x="517" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="389" y="310" as="sourcePoint" />
+            <mxPoint x="559" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="108" y="310" as="sourcePoint" />
+            <mxPoint x="278" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="430" as="sourcePoint" />
+            <mxPoint x="260" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="480" as="sourcePoint" />
+            <mxPoint x="220" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="10" y="530" as="sourcePoint" />
+            <mxPoint x="180" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="530" as="sourcePoint" />
+            <mxPoint x="460" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="329" y="480" as="sourcePoint" />
+            <mxPoint x="499" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RR5euRdX76oXRWHgwMfk-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="430" as="sourcePoint" />
+            <mxPoint x="540" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
