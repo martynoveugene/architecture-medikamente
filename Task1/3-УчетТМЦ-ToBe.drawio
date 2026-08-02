@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="-2PmFHpfq4dmdSzvEnP8">
+    <mxGraphModel dx="994" dy="697" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KYSDH0IwFD3329o3tCi_-1" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" value="База данных 1С:Бухгалтерия" vertex="1">
+          <mxGeometry height="110" width="130" x="580" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-2" edge="1" parent="1" source="KYSDH0IwFD3329o3tCi_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="KYSDH0IwFD3329o3tCi_-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-3" connectable="0" parent="KYSDH0IwFD3329o3tCi_-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Расходники" vertex="1">
+          <mxGeometry relative="1" x="0.3909" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-4" edge="1" parent="1" source="KYSDH0IwFD3329o3tCi_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="KYSDH0IwFD3329o3tCi_-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-5" connectable="0" parent="KYSDH0IwFD3329o3tCi_-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Приход/&lt;br&gt;Расход" vertex="1">
+          <mxGeometry relative="1" x="-0.2969" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-6" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="Учет ТМЦ/&lt;br&gt;Кладовщик" vertex="1">
+          <mxGeometry height="120" width="120" x="340" y="164.5" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-7" edge="1" parent="1" source="KYSDH0IwFD3329o3tCi_-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="KYSDH0IwFD3329o3tCi_-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-8" connectable="0" parent="KYSDH0IwFD3329o3tCi_-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Товар/&lt;br&gt;Накладные" vertex="1">
+          <mxGeometry relative="1" x="-0.2267" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-9" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Поставщик" vertex="1">
+          <mxGeometry height="50" width="100" x="100" y="114.5" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-10" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач" vertex="1">
+          <mxGeometry height="50" width="100" x="100" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-11" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" value="База данных 1С:Торговля и склад" vertex="1">
+          <mxGeometry height="105" width="130" x="580" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-14" edge="1" parent="1" source="KYSDH0IwFD3329o3tCi_-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="KYSDH0IwFD3329o3tCi_-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KYSDH0IwFD3329o3tCi_-15" connectable="0" parent="KYSDH0IwFD3329o3tCi_-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Обмен&lt;br&gt;данными" vertex="1">
+          <mxGeometry relative="1" x="-0.2637" y="-1" as="geometry">
+            <mxPoint x="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
